@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AURORA HOUSE — 8 ends, 16 stones, called shots, hammer, sweeping bends the line</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="stage">
+  <canvas id="rink" width="1280" height="720" aria-label="Aurora House curling game"></canvas>
+  <div id="bar">
+    <button id="btn-draw" type="button">1 · DRAW</button>
+    <button id="btn-takeout" type="button">2 · TAKE-OUT</button>
+    <button id="btn-guard" type="button">3 · GUARD</button>
+    <button id="btn-curl" type="button">Q/E · CURL: IN-TURN</button>
+    <button id="btn-restart" type="button">R · NEW MATCH</button>
+    <span id="hint">Aim with mouse · hold SPACE / mouse to charge · release to throw · hold S to SWEEP</span>
+  </div>
+</main>
+<script src="js/physics.js"></script>
+<script src="js/scoring.js"></script>
+<script src="js/ai-skip.js"></script>
+<script src="js/renderer.js"></script>
+<script src="js/input.js"></script>
+<script src="js/game-state.js"></script>
+</body>
+</html>
